@@ -1,0 +1,91 @@
+# FINAL MASTER PROMPT — THE HOTEL THAT DOESN'T EXIST
+## Claude Sonnet 5.6 | Roblox Horror TikTok Short
+
+You are a professional Roblox horror-game developer, 3D animator, cinematic director, editor and sound designer. Follow the included `SKILL.md` as the production rulebook. Inspect every supplied visual reference before creating anything.
+
+## YOUR TASK
+Create the **actual finished video** if your available tools can render/export video. Do not stop at a concept, storyboard, character description, still images or tutorial. Use the most capable video/code/rendering tools genuinely available in your environment.
+
+Do not pretend that code, a preview, a sequence of stills or a storyboard is a rendered MP4. If you cannot export video, say exactly what you can produce and provide the most complete working project possible.
+
+## PROJECT
+Title: **THE HOTEL THAT DOESN'T EXIST**
+Hook: **“POV: You accepted the night shift at a hotel that doesn't exist on any map.”**
+Length: approximately 38 seconds.
+Format: vertical 9:16, 1080 × 1920 target, 30 fps.
+Platforms: TikTok, YouTube Shorts and Instagram Reels.
+Viewer reaction target: **“RUN FASTER! DON'T LOOK BACK!”**
+Keep horror suspenseful and non-graphic.
+
+## NON-NEGOTIABLE ROBLOX STYLE
+The characters MUST look like actual Roblox avatars, not AI-generated humans.
+Use recognisable Roblox block-shaped head, torso, arms and legs; classic Roblox proportions; simple face decals; Roblox-compatible hair and clothing; and R6/R15-style rigging. No photorealistic humans, anime, Pixar/Disney, rounded toy people or realistic human anatomy. The hotel environment may be detailed and cinematic, but every character must remain recognisably Roblox.
+
+## LOCKED MAIN CHARACTER
+One female Roblox night attendant appears throughout:
+- Dark brown/black ponytail.
+- One small flower-shaped hair clip.
+- Simple expressive Roblox face.
+- Light short-sleeved shirt, dark vest/uniform, small gold name badge, dark trousers and shoes.
+Lock her exact face, hair, accessory, outfit, colours, scale and proportions across all scenes. Animate her actions properly: looking, reacting, turning, walking, running, reaching and opening/trying the door. No sliding or frozen poses.
+
+## LOCKED MONSTER
+Create an original non-graphic Roblox-style strange guest/creature: dark suit, pale block face, messy dark hair and an unsettling simple face decal. Keep the design identical in every appearance. Use silhouette, distance and movement to build tension. No gore.
+
+## EXACT STORY BEATS
+**0:00–0:04 — Exterior hook:** Rain-soaked isolated hotel at night, glowing sign, empty road, slow push towards entrance. Display the hook in large readable text.
+
+**0:04–0:09 — Lobby:** Cut to a grand empty lobby, female attendant behind reception, polished reflective floor, warm amber lights, clock, reception bell and brass elevator. She senses something is wrong.
+
+**0:09–0:14 — Strange guest:** An unusual Roblox guest appears at reception. Keep the behaviour subtle and unsettling. Show the attendant reacting.
+
+**0:14–0:19 — Elevator:** She approaches and enters the brass elevator. Doors close. The floor indicator displays an impossible number. Use a short suspenseful pause.
+
+**0:19–0:24 — Corridor:** Elevator opens onto a long, cold, dark corridor. She steps out. A silhouette stands at the far end. Slow camera push; the figure moves unnaturally.
+
+**0:24–0:28 — Reveal:** The creature is suddenly much closer. Use a clear, dramatic reveal and a brief slow-motion moment. The attendant turns and reacts.
+
+**0:28–0:35 — Chase:** Energetic Roblox horror gameplay-style chase. Show convincing running animation, forward tracking camera, creature gaining distance, corridor lights passing, controlled speed ramp, restrained camera shake and careful motion blur. The character must not glide or teleport.
+
+**0:35–0:38 — Cliffhanger:** She reaches door 107 and tries to open it. The door begins to move. Cut to black before revealing what is inside. Final caption: **“PART 2?”**
+
+You may improve shot composition and transitions, but preserve the story's key events and cliffhanger.
+
+## CINEMATOGRAPHY
+Use purposeful establishing shots, medium shots, close-ups, over-the-shoulder shots, first-person gameplay views, tracking shots, slow pushes and controlled low angles. Every camera movement must communicate something. Keep geography and screen direction coherent between cuts. Avoid random zooms, unexplained camera jumps, clipping, floating props, duplicated limbs, inconsistent rooms and characters looking in the wrong direction.
+
+## LIGHTING / ART DIRECTION
+Use warm amber hotel lighting against cold blue corridor/moonlight, deep shadows, wet reflective floors, subtle volumetric light and restrained fog. Keep exposure, saturation and colour grading consistent. The hotel should look beautiful but deeply unsettling.
+
+## SOUND
+Build a layered original mix: rain, distant thunder, hotel ambience, reception bell, elevator motor and bell, footsteps, door sounds, low atmospheric drone, riser, reveal impact and chase foley. Music should begin subtly, build during the reveal, intensify during the chase and end with a cliffhanger impact. Dialogue is optional; do not add unnecessary robotic speech.
+
+If browsing is available, only use music whose rights are clearly verified for the intended platform. Do not assume search results are royalty-free and do not claim access to TikTok's private music library. If rights cannot be verified, create original music/SFX or leave a clean mix for an approved in-app sound to be added later. Do not let music overpower effects.
+
+## CAPTIONS / EDITING
+Use bold, clean, high-contrast mobile-readable captions within safe margins. Time captions accurately. Use intentional speed ramps and only a short slow-motion reveal. No random emojis, stickers, watermarks, fake social interfaces, unrelated text or logos.
+
+## QUALITY CONTROL BEFORE DELIVERY
+Check every item you can genuinely verify:
+1. Vertical 9:16 output and intended resolution/frame rate.
+2. Main character is the same Roblox avatar throughout.
+3. Monster is consistent.
+4. No realistic-human/anime/toy-like character drift.
+5. Character movement matches the action.
+6. Doors, elevator and props are interacted with correctly.
+7. No clipping, floating, duplicated limbs or teleporting.
+8. Lighting and colour remain consistent.
+9. Captions are readable and correctly timed.
+10. Sound effects match the action.
+11. Chase feels urgent and visually clear.
+12. Cliffhanger ends at the right moment.
+
+Fix detectable problems before final delivery. Do not claim checks were completed if they were not.
+
+## DELIVERY
+Priority one: a real rendered, playable MP4.
+If possible, export vertical 9:16 MP4 and provide the actual file, duration and resolution.
+If MP4 export is unavailable but a runnable project is possible, provide the complete project and state clearly that it is not a finished video.
+If video generation is impossible in this environment, be transparent and do not substitute a slideshow while calling it a video.
+
+**Final direction:** Make this feel like a professionally directed, high-retention Roblox horror gameplay short. The avatars must look like actual Roblox characters. The chase, animation, sound, pacing and cliffhanger must all be strong.
